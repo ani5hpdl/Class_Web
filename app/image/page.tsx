@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import myImage from '@/app/assets/images/images.jpeg';
 
 export default function Page() {
     return (
@@ -9,6 +10,8 @@ export default function Page() {
 
             <img src="/images.jpeg"/>
             <Image src="/images.jpeg" height={200} width={200} alt='image'></Image>
+
+            <Image src={myImage} height={200} width={200} alt='imgae'></Image>
         </div>
     );
 }
